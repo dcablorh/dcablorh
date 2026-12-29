@@ -2,9 +2,9 @@
 
 `dcablorh@github ~ $ whoami --ascii`
 
-<img src="assets/terminal-identity-solarized.svg" width="100%" alt="dcablorh: software engineer and blockchain developer. A rotating three-dimensional ASCII torus beside a live terminal identity panel."/>
+<img src="assets/terminal-portrait-solarized.svg" width="100%" alt="dcablorh: software engineer and blockchain developer. An ASCII rendering of the public GitHub avatar beside a live terminal identity panel."/>
 
-<sub><a href="assets/terminal-identity-solarized-still.svg">Static version</a> · Original procedural ASCII animation · No external services</sub>
+<sub><a href="assets/terminal-portrait-solarized-still.svg">Static version</a> · ASCII avatar portrait and terminal animation · No external services</sub>
 
 </div>
 
