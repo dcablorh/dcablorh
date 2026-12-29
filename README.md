@@ -2,9 +2,9 @@
 
 `dcablorh@github ~ $ whoami --ascii`
 
-<img src="assets/terminal-identity.svg" width="100%" alt="dcablorh: software engineer and blockchain developer. A rotating three-dimensional ASCII torus beside a live terminal identity panel."/>
+<img src="assets/terminal-identity-solarized.svg" width="100%" alt="dcablorh: software engineer and blockchain developer. A rotating three-dimensional ASCII torus beside a live terminal identity panel."/>
 
-<sub><a href="assets/terminal-identity-still.svg">Static version</a> · Original procedural ASCII animation · No external services</sub>
+<sub><a href="assets/terminal-identity-solarized-still.svg">Static version</a> · Original procedural ASCII animation · No external services</sub>
 
 </div>
 
@@ -14,7 +14,7 @@
 
 `dcablorh@github ~ $ ls -la ~/projects`
 
-<img src="assets/terminal-projects.svg" width="100%" alt="Selected public projects in a terminal directory: Tagnym, Seeq, DoItWell, Sencheq, SottoLink and SealQuote."/>
+<img src="assets/terminal-projects-solarized.svg" width="100%" alt="Selected public projects in a terminal directory: Tagnym, Seeq, DoItWell, Sencheq, SottoLink and SealQuote."/>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 `dcablorh@github ~ $ cat ~/toolbox.txt`
 
-<img src="assets/terminal-stack.svg" width="100%" alt="My toolbox: Rust, Solidity, Stellar, Sui, JavaScript, TypeScript, React, React Native, Kotlin, Node.js, MySQL, Git and GitHub."/>
+<img src="assets/terminal-stack-solarized.svg" width="100%" alt="My toolbox: Rust, Solidity, Stellar, Sui, JavaScript, TypeScript, React, React Native, Kotlin, Node.js, MySQL, Git and GitHub."/>
 
 </div>
 
