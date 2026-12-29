@@ -1,38 +1,45 @@
-![dcablorh — Build useful things. An animated orbital illustration.](assets/profile-orbit.gif)
+<div align="center">
 
-## Hi, I’m dcablorh.
+`dcablorh@github ~ $ whoami --ascii`
 
-I'm a software developer and blockchain engineer. I like building products that make complex technology feel simple, whether that's moving money, finding a photo without an internet connection, or turning an idea into a useful piece of software.
+<img src="assets/terminal-identity.svg" width="100%" alt="dcablorh: software engineer and blockchain developer. A rotating three-dimensional ASCII torus beside a live terminal identity panel."/>
 
-[LinkedIn ↗](https://linkedin.com/in/dcablorh) · [X ↗](https://x.com/dcablorh) · [Instagram ↗](https://instagram.com/dcablorh) · [Still banner](assets/profile-still.png)
+<sub><a href="assets/terminal-identity-still.svg">Static version</a> · Original procedural ASCII animation · No external services</sub>
 
----
+</div>
 
-## Selected work
+<br/>
 
-### Finance & decentralized systems
+<div align="center">
 
-- **[Tagnym ↗](https://github.com/dcablorh/Name)** — Send testnet payments by social handle, with Stellar escrow and cross-chain USDC routes.
-- **[Sencheq ↗](https://github.com/dcablorh/cheque)** — Shareable digital cheques that recipients can claim from a link.
-- **[SottoLink ↗](https://github.com/dcablorh/link)** — Invoices and on-chain payment reconciliation for businesses.
-- **[SealQuote ↗](https://github.com/dcablorh/quote)** — A sealed-bid trading workflow built around private offers and verifiable settlement.
-- **[Suidrop ↗](https://github.com/dcablorh/suidrop)** — An earlier experiment in token distribution via QR codes on Sui.
+`dcablorh@github ~ $ ls -la ~/projects`
 
-### Mobile AI & developer tools
+<img src="assets/terminal-projects.svg" width="100%" alt="Selected public projects in a terminal directory: Tagnym, Seeq, DoItWell, Sencheq, SottoLink and SealQuote."/>
 
-- **[Seeq ↗](https://github.com/dcablorh/seeq)** — Android photo search using natural language and on-device multimodal AI.
-- **[DoItWell ↗](https://github.com/dcablorh/doitwell)** — A design and development workflow for coding agents, backed by a curated resource catalog.
+</div>
 
-These are software projects and experiments; their repositories describe the current capabilities, test environments and setup instructions.
+**Explore the source:** [Tagnym](https://github.com/dcablorh/Name) · [Seeq](https://github.com/dcablorh/seeq) · [DoItWell](https://github.com/dcablorh/doitwell) · [Sencheq](https://github.com/dcablorh/cheque) · [SottoLink](https://github.com/dcablorh/link) · [SealQuote](https://github.com/dcablorh/quote)
 
----
+<sub>Also: <a href="https://github.com/dcablorh/suidrop">Suidrop</a>, an earlier Sui experiment in QR-based token distribution. <a href="https://github.com/dcablorh?tab=repositories">All public repositories ↗</a></sub>
 
-## My toolbox
+<br/>
 
-**Systems & smart contracts** — Rust, Solidity, Stellar, Sui  
-**Web & mobile** — JavaScript, TypeScript, React, React Native, Kotlin, Node.js  
-**Data & engineering** — MySQL, Git, GitHub
+<div align="center">
 
-I’m interested in the intersection of privacy, practical AI, payment infrastructure and thoughtfully designed interfaces.
+`dcablorh@github ~ $ cat ~/toolbox.txt`
 
-[Explore my public repositories ↗](https://github.com/dcablorh?tab=repositories)
+<img src="assets/terminal-stack.svg" width="100%" alt="My toolbox: Rust, Solidity, Stellar, Sui, JavaScript, TypeScript, React, React Native, Kotlin, Node.js, MySQL, Git and GitHub."/>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+`dcablorh@github ~ $ cat ~/contact.txt`
+
+**[LinkedIn ↗](https://linkedin.com/in/dcablorh) &nbsp; / &nbsp; [X ↗](https://x.com/dcablorh) &nbsp; / &nbsp; [Instagram ↗](https://instagram.com/dcablorh)**
+
+<sub>Build useful things. Keep learning. Make technology feel human.</sub>
+
+</div>
